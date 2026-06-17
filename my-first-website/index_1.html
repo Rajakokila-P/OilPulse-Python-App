@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raja | Web Developer & Cybersecurity Student</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-logo">Raja<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Rajakokila<br><span class="highlight">Muralitharan</span></h1>
+      <p class="hero-sub">Computer Science Student · Cybersecurity Enthusiast · Web Developer</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <span class="avatar-initials">RM</span>
+        </div>
+      </div>
+      <div class="avatar-badge">👨‍💻 Available for roles</div>
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-label">Who I Am</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a Computer Science student at <strong>Bath Spa University</strong>, currently learning web development and cybersecurity. With a background in UK government and public sector administration, I'm transitioning into a tech-focused career.</p>
+          <p>I hold active <strong>SC Clearance</strong> and am pursuing <strong>CompTIA Security+</strong> and <strong>Cisco CyberOps Associate</strong> certifications. I'm passionate about building clean, functional websites and protecting digital systems.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">SC</span>
+            <span class="stat-desc">Active Clearance</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">10+</span>
+            <span class="stat-desc">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-desc">Certifications in Progress</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-desc">Languages Spoken</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔒</div>
+          <h3>Cybersecurity</h3>
+          <div class="skill-tags">
+            <span class="tag">CyberOps</span>
+            <span class="tag">Security+</span>
+            <span class="tag">SIEM</span>
+            <span class="tag">MITRE ATT&CK</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🖥️</div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Windows</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📋</div>
+          <h3>Administration</h3>
+          <div class="skill-tags">
+            <span class="tag">GDPR</span>
+            <span class="tag">Data Handling</span>
+            <span class="tag">Project Mgmt</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🌍</span>
+            <span class="project-tag">Live</span>
+          </div>
+          <h3>My First Website</h3>
+          <p>A portfolio website built with HTML, CSS and JavaScript. Deployed live using GitHub Pages.</p>
+          <div class="project-tech">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+          <a href="https://rajakokila-m.github.io/my-first-website/" target="_blank" class="project-link">View Live →</a>
+        </div>
+        <div class="project-card project-card-soon">
+          <div class="project-header">
+            <span class="project-icon">🔐</span>
+            <span class="project-tag tag-soon">Coming Soon</span>
+          </div>
+          <h3>Cybersecurity Dashboard</h3>
+          <p>A SOC-themed log monitoring dashboard — in progress as part of my CyberOps studies.</p>
+          <div class="project-tech">
+            <span class="tag">Python</span>
+            <span class="tag">SIEM</span>
+            <span class="tag">Logs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SECTION -->
+  <section class="section section-alt" id="interactive">
+    <div class="container center">
+      <p class="section-label">Try It Out</p>
+      <h2 class="section-title">JavaScript in Action</h2>
+      <p class="section-desc">Click the button below to see JavaScript working live on this page.</p>
+      <div class="interactive-box">
+        <button class="btn btn-primary" onclick="showMessage()">Click Me 👋</button>
+        <div id="message" class="message-output"></div>
+        <div class="counter-area">
+          <button class="btn btn-outline" onclick="changeCount(-1)">−</button>
+          <span id="counter" class="counter-num">0</span>
+          <button class="btn btn-outline" onclick="changeCount(1)">+</button>
+        </div>
+        <p class="counter-label">Click counter — try it!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container center">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-desc">Open to SOC Analyst, Cybersecurity, and Web Development opportunities across the UK.</p>
+      <div class="contact-cards">
+        <a href="mailto:raja110880.rm@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span>raja110880.rm@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/rajakokila-muralitharan-4b3689120" target="_blank" class="contact-card">
+          <span class="contact-icon">💼</span>
+          <span>LinkedIn Profile</span>
+        </a>
+        <a href="https://github.com/rajakokila-m" target="_blank" class="contact-card">
+          <span class="contact-icon">🐙</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Rajakokila Muralitharan · Built with HTML, CSS & JavaScript</p>
+    <p class="footer-sub">St Helens, UK · SC Cleared · Bath Spa University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
