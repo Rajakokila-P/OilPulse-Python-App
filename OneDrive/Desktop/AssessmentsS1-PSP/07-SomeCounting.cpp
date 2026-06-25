@@ -23,9 +23,9 @@ int main() {
     }
 
     cout << "\nCount up from 100 to 200 in steps of 5:" << endl;
-    for (int i = 100; i <= 200; i += 5) {
-        cout << i << endl;
-    }
+for (int i = 100; i <= 200; i += 5) {
+    cout << i << endl;
+}
 
     return 0;
 }
